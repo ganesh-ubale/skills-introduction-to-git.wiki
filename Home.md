@@ -1,2 +1,3 @@
-Welcome to the skills-introduction-to-git wiki!
-This is test
+# Welcome to the skills-introduction-to-git wiki!
+
+* This is test
